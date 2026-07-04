@@ -1,4 +1,4 @@
-# CForge: LeetCode Tracker & Competitive Programming Leaderboards 🚀
+# CompeteOnCode: LeetCode Tracker & Competitive Programming Leaderboards 🚀
 
 <div align="center">
 
@@ -11,11 +11,11 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
 [Features](#✨-key-features)• [Quick Start](#🚀-getting-started) • [Documentation](#📚-api-documentation) • [Tech Stack](#🛠-technology-stack) • [Contributing](#🤝-contributing)
-<img src="frontend/public/preview/preview.png" alt="CForge Preview" style="border: 2px solid #666; border-radius: 8px;" />
+<img src="frontend/public/preview/preview.png" alt="CompeteOnCode Preview" style="border: 2px solid #666; border-radius: 8px;" />
 
 </div>
 
-CForge is a powerful full-stack platform focused on competitive programming progress tracking and peer-based learning. It features an advanced LeetCode Problem Tracker with smart review reminders and room-based leaderboards that aggregate statistics from multiple platforms (LeetCode, Codeforces, GitHub). Built with performance and community in mind, it enables users to create rooms, compare coding progress with peers, and maintain consistent practice through structured reviews. With progressive web app (PWA) capabilities, real-time communication, and comprehensive analytics, CForge helps competitive programmers and interview candidates enhance their skills through healthy competition and systematic problem review.
+CompeteOnCode is a powerful full-stack platform focused on competitive programming progress tracking and peer-based learning. It features an advanced LeetCode Problem Tracker with smart review reminders and room-based leaderboards that aggregate statistics from multiple platforms (LeetCode, Codeforces, GitHub). Built with performance and community in mind, it enables users to create rooms, compare coding progress with peers, and maintain consistent practice through structured reviews. With progressive web app (PWA) capabilities, real-time communication, and comprehensive analytics, CompeteOnCode helps competitive programmers and interview candidates enhance their skills through healthy competition and systematic problem review.
 
 ## ✨ Key Features
 
@@ -176,8 +176,8 @@ CForge is a powerful full-stack platform focused on competitive programming prog
 
    ```bash
    # Clone the repository
-   git clone https://github.com/4xush/CForge.git
-   cd cforge
+   git clone https://github.com/shivankitj/CompeteOnCode.git
+   cd CompeteOnCode
 
    # Install dependencies
    npm install
@@ -399,8 +399,8 @@ The frontend architecture emphasizes component reusability, responsive design, a
    VitePWA({
      registerType: "autoUpdate",
      manifest: {
-       name: "CForge",
-       short_name: "CForge",
+       name: "CompeteOnCode",
+       short_name: "CompeteOnCode",
        theme_color: "#6b46c1",
        icons: [
          // Icon configurations
@@ -470,7 +470,7 @@ We welcome contributions! Here's how you can help:
 
 ## 📱 Mobile & PWA Features
 
-CForge is fully installable as a Progressive Web App on both mobile and desktop devices:
+CompeteOnCode is fully installable as a Progressive Web App on both mobile and desktop devices:
 
 ### Installation
 
@@ -500,4 +500,4 @@ CForge is fully installable as a Progressive Web App on both mobile and desktop 
 - Codeforces API
 - GitHub API
 
-Built by Shivankit : )
+
