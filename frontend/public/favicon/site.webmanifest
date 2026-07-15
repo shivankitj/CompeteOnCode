@@ -1,0 +1,31 @@
+{
+  "name": "CompeteOnCode",
+  "short_name": "CompeteOnCode",
+  "description": "LeetCode Tracker & Competitive Programming Leaderboards.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#6b46c1",
+  "background_color": "#6b46c1",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

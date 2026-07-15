@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://www.competeoncode.live/</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/login</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/signup</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/dashboard</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/rooms</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/settings</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/help</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/about</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/logout</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.competeoncode.live/contest-central</loc>
+    <lastmod>2025-06-23T13:25:08.632Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.outline-text {
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+}
+
+.glow-outline:hover {
+  -webkit-text-stroke: 2px transparent;
+  -webkit-text-stroke-color: transparent;
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.7), 0 0 40px rgba(147, 51, 234, 0.5),
+    0 0 60px rgba(147, 51, 234, 0.3);
+  background: linear-gradient(45deg, #9333ea, #0070f3);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s infinite ease-in-out;
+}
+
+@keyframes pulse-slow {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Custom Scrollbar Styles (WebKit + Firefox) */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #4b2563 #101014;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #4b2563;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6d28d9;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* For elements with overflow-y-auto, apply minimal scrollbar */
+.overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: #4b2563 transparent;
+}
+
+/* Custom scrollbar for room modal */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #ea580c #374151;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #374151;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #ea580c;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #f97316;
+}
