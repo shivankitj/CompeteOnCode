@@ -9,10 +9,6 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-v5+-green.svg)
 ![PWA Ready](https://img.shields.io/badge/PWA-Ready-blueviolet.svg)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-
-[Features](#✨-key-features)• [Quick Start](#🚀-getting-started) • [Documentation](#📚-api-documentation) • [Tech Stack](#🛠-technology-stack) • [Contributing](#🤝-contributing)
-<img src="frontend/public/preview/preview.png" alt="CompeteOnCode Preview" style="border: 2px solid #666; border-radius: 8px;" />
-
 </div>
 
 CompeteOnCode is a powerful full-stack platform focused on competitive programming progress tracking and peer-based learning. It features an advanced LeetCode Problem Tracker with smart review reminders and room-based leaderboards that aggregate statistics from multiple platforms (LeetCode, Codeforces, GitHub). Built with performance and community in mind, it enables users to create rooms, compare coding progress with peers, and maintain consistent practice through structured reviews. With progressive web app (PWA) capabilities, real-time communication, and comprehensive analytics, CompeteOnCode helps competitive programmers and interview candidates enhance their skills through healthy competition and systematic problem review.
