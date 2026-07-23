@@ -75,11 +75,9 @@ class RedisClient {
             }
 
             const redisConfig = {
-                username: process.env.REDIS_USERNAME,
-                password: process.env.REDIS_PASSWORD,
                 socket: {
-                    host: process.env.REDIS_HOST,
-                    port: Number.parseInt(process.env.REDIS_PORT),
+                    host: process.env.REDIS_HOST || 'localhost',
+                    port: Number.parseInt(process.env.REDIS_PORT) || 6379,
                     connectTimeout: 10000,
                     lazyConnect: true,
                     reconnectStrategy: (retries) => {
@@ -92,10 +90,18 @@ class RedisClient {
                 },
             };
 
-            logger.info("Redis: Creating client with cloud config", {
-                host: redisConfig.host,
-                port: redisConfig.port,
-                username: redisConfig.username,
+            // Only include auth fields if they are actually set (Docker Redis often has no auth)
+            if (process.env.REDIS_USERNAME) {
+                redisConfig.username = process.env.REDIS_USERNAME;
+            }
+            if (process.env.REDIS_PASSWORD) {
+                redisConfig.password = process.env.REDIS_PASSWORD;
+            }
+
+            logger.info("Redis: Creating client with config", {
+                host: redisConfig.socket.host,
+                port: redisConfig.socket.port,
+                hasAuth: !!(redisConfig.username || redisConfig.password),
             })
 
             this.client = redis.createClient(redisConfig)
