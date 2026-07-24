@@ -17,20 +17,29 @@ const Hero = () => {
     }
   };
 
+  // Shared text style for the layered glow effect
+  const baseTextClass =
+    "font-extrabold tracking-tighter select-none leading-[0.85] w-full text-center";
+  const textSizeStyle = {
+    fontSize: "clamp(2.5rem, 10vw, 11rem)",
+  };
+
   return (
     <section className="min-h-[98vh] flex items-center justify-center relative overflow-hidden pt-20 px-4">
       <div className="absolute inset-0 bg-black opacity-60"></div>
       <div
-        className="relative z-10 text-center"
+        className="relative z-10 text-center w-full max-w-[95vw]"
         ref={textRef}
         onMouseMove={handleMouseMove}
         onMouseEnter={() => setIsHovering(true)}
         onMouseLeave={() => setIsHovering(false)}
       >
-        <div className="relative inline-block">
+        <div className="relative inline-block w-full">
+          {/* Main text layer */}
           <h1
-            className="text-[80px] sm:text-[120px] md:text-[160px] lg:text-[200px] font-extrabold tracking-tight select-none cursor-pointer leading-none"
+            className={baseTextClass + " cursor-pointer"}
             style={{
+              ...textSizeStyle,
               WebkitTextFillColor: "transparent",
               WebkitTextStrokeWidth: "1px",
               WebkitTextStrokeColor: "rgba(190, 190, 190, 0.69)",
@@ -38,11 +47,17 @@ const Hero = () => {
               zIndex: 2,
             }}
           >
-            COMPETEONCODE
+            <span className="block">COMPETE</span>
+            <span className="block">ONCODE</span>
           </h1>
+          {/* Purple glow layer */}
           <h1
-            className="text-[80px] sm:text-[120px] md:text-[160px] lg:text-[200px] font-extrabold tracking-tight absolute top-0 left-0 w-full text-center pointer-events-none select-none leading-none"
+            className={
+              baseTextClass +
+              " absolute top-0 left-0 pointer-events-none"
+            }
             style={{
+              ...textSizeStyle,
               WebkitTextFillColor: "transparent",
               WebkitTextStrokeWidth: "1.5px",
               WebkitTextStrokeColor: isHovering
@@ -56,11 +71,17 @@ const Hero = () => {
               zIndex: 1,
             }}
           >
-            COMPETEONCODE
+            <span className="block">COMPETE</span>
+            <span className="block">ONCODE</span>
           </h1>
+          {/* Pink outer glow layer */}
           <h1
-            className="text-[80px] sm:text-[120px] md:text-[160px] lg:text-[200px] font-extrabold tracking-tight absolute top-0 left-0 w-full text-center pointer-events-none select-none leading-none"
+            className={
+              baseTextClass +
+              " absolute top-0 left-0 pointer-events-none"
+            }
             style={{
+              ...textSizeStyle,
               WebkitTextFillColor: "transparent",
               WebkitTextStrokeWidth: "1.5px",
               WebkitTextStrokeColor: isHovering
@@ -74,11 +95,12 @@ const Hero = () => {
               zIndex: 0,
             }}
           >
-            COMPETEONCODE
+            <span className="block">COMPETE</span>
+            <span className="block">ONCODE</span>
           </h1>
         </div>
         <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-300 mb-2 max-w-3xl mx-auto font-light tracking-wide mt-4 sm:mt-6 px-4">
-          LeetCode Tracker & Competitive Programming Leaderboard.
+          LeetCode Tracker {"&"} Competitive Programming Leaderboard.
         </p>
         <p className="text-sm sm:text-base md:text-lg text-gray-400 mb-6 max-w-2xl mx-auto font-light px-4">
           Track solved problems, create room-based communities, and enhance your
@@ -92,7 +114,7 @@ const Hero = () => {
               size="lg"
               onClick={() => window.open("/signup", "_blank")}
             >
-              Track LeetCode & Join Rooms
+              Track LeetCode {"&"} Join Rooms
               <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform" />
             </ClassyButton>
             <ClassyButton

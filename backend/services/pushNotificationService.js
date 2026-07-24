@@ -4,16 +4,27 @@ const PushSubscription = require('../models/PushSubscription');
 // VAPID keys - Generate these once and store in environment variables
 // Run: npx web-push generate-vapid-keys
 const vapidKeys = {
-  publicKey: process.env.VAPID_PUBLIC_KEY || 'BEl62iUYgUivxIkv69yViEuiBIa40HI6YrrfQAsxSR_-HitCOvfHLHXMQJWZDxaiAKDdkdBMrPushServiceBxleroy',
-  privateKey: process.env.VAPID_PRIVATE_KEY || 'UxI-mvHXXQOzjTmS5aUXFmSqRXBcSI0_J3C8Q1wJQHU'
+  publicKey: process.env.VAPID_PUBLIC_KEY || '',
+  privateKey: process.env.VAPID_PRIVATE_KEY || ''
 };
 
-// Configure web-push
-webpush.setVapidDetails(
-  'mailto:your-email@competeoncode.live',
-  vapidKeys.publicKey,
-  vapidKeys.privateKey
-);
+// Configure web-push (wrapped in try-catch to prevent crash if keys are missing)
+let vapidConfigured = false;
+try {
+  if (vapidKeys.publicKey && vapidKeys.privateKey) {
+    webpush.setVapidDetails(
+      process.env.VAPID_EMAIL || 'mailto:admin@competeoncode.live',
+      vapidKeys.publicKey,
+      vapidKeys.privateKey
+    );
+    vapidConfigured = true;
+    console.log('✅ VAPID keys configured successfully for push notifications');
+  } else {
+    console.warn('⚠️ VAPID keys not configured — push notifications will be unavailable');
+  }
+} catch (error) {
+  console.warn('⚠️ Failed to configure VAPID keys:', error.message);
+}
 
 class PushNotificationService {
   /**

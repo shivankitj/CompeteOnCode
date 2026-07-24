@@ -7,8 +7,10 @@ const getGitHubStats = async (githubUsername) => {
         };
 
         // Add GitHub token if available for higher rate limits
-        if (process.env.GITHUB_TOKEN) {
-            headers.Authorization = `token ${process.env.GITHUB_TOKEN}`;
+        // Only use token if it looks like a real token (not a placeholder)
+        const githubToken = process.env.GITHUB_TOKEN;
+        if (githubToken && githubToken.length > 20 && !githubToken.includes('your_') && !githubToken.includes('placeholder')) {
+            headers.Authorization = `token ${githubToken}`;
         }
 
         const response = await axios.get(`https://api.github.com/users/${githubUsername}`, {

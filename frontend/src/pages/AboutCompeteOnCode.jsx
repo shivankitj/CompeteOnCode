@@ -110,7 +110,7 @@ const AboutCompeteOnCode = () => {
               About the Developer
             </h2>
             <p className="text-sm sm:text-base text-gray-400">
-              <span className="font-semibold text-white">Ayush Kumar</span> -
+              <span className="font-semibold text-white">Shivankit Jaiswal</span> -
               B.Tech undergraduate student at{" "}
               <a
                 href="https://www.iiitg.ac.in/"
@@ -120,12 +120,12 @@ const AboutCompeteOnCode = () => {
               >
                 IIIT-Guwahati
               </a>{" "}
-              specializing in Electronics and Communication Engineering, with a
+              specializing in Computer Science and Engineering, with a
               passion for problem-solving and building user-focused
               applications.
             </p>
             <a
-              href="https://4xush.github.io/portfolio/"
+              href="https://shivankitj.github.io"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full text-white font-medium shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40 transition-all duration-300 text-sm sm:text-base mt-4"

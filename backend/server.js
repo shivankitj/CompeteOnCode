@@ -1,5 +1,5 @@
 if (process.env.NODE_ENV !== 'production') {
-  require('dotenv').config();
+  require('dotenv').config({ path: require('path').resolve(__dirname, '.env') });
 }
 
 const express = require('express');
@@ -26,7 +26,7 @@ if (process.env.NODE_ENV !== 'production') {
 }
 
 // Validate required environment variables
-const requiredEnvVars = ['MONGODB_URI', 'JWT_SECRET', 'ENCRYPTION_KEY', 'FRONTEND_URL'];
+const requiredEnvVars = ['MONGODB_URI', 'JWT_SECRET', 'CRYPTO_SECRET', 'FRONTEND_URL'];
 const missingEnvVars = requiredEnvVars.filter((varName) => !process.env[varName]);
 if (missingEnvVars.length > 0) {
   logger.error(`Missing required environment variables: ${missingEnvVars.join(', ')}`);

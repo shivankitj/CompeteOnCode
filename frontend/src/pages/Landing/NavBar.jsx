@@ -212,7 +212,7 @@ const DeveloperResources = () => (
           size="lg"
           onClick={() =>
             window.open(
-              "https://github.com/4xush/CompeteOnCode/blob/master/README.md",
+              "https://github.com/shivankitj/CompeteOnCode/README.md",
               "_blank"
             )
           }
@@ -356,7 +356,7 @@ const Footer = () => (
             About
           </a>
           <a
-            href="https://github.com/4xush/CompeteOnCode"
+            href="https://github.com/shivankitj/CompeteOnCode"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-purple-400 transition-colors duration-200"
@@ -366,7 +366,7 @@ const Footer = () => (
         </div>
       </div>
       <div className="text-center text-gray-400 text-sm">
-        <p>Â© 2024 CompeteOnCode. All rights reserved.</p>
+        <p>Â© 2026 CompeteOnCode. All rights reserved.</p>
       </div>
     </div>
   </footer>
